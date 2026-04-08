@@ -1,0 +1,26 @@
+# Зависимости Node.js
+node_modules/
+
+# Локальная конфигурация с секретами и адресами камер
+config.js
+
+# Временные загрузки и собранные скриншоты
+downloads/
+screenshots/
+
+# Логи выполнения
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Локальные файлы окружения
+.env
+.env.*
+
+# Служебные файлы редакторов и ОС
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
